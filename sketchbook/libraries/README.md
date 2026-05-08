@@ -1,0 +1,8 @@
+[env:nanoatmega328]
+platform = atmelavr
+board = nanoatmega328
+framework = arduino
+
+lib_deps =
+    adafruit/Adafruit PWM Servo Driver Library
+
